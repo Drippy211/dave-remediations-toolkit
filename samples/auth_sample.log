@@ -1,0 +1,14 @@
+2026-12-12T02:14:03.120000+02:00 ubuntu-server sshd[2101]: Failed password for invalid user admin from 203.0.113.45 port 52344 ssh2
+2026-12-12T02:14:05.310000+02:00 ubuntu-server sshd[2103]: Failed password for invalid user admin from 203.0.113.45 port 52346 ssh2
+2026-12-12T02:14:08.220000+02:00 ubuntu-server sshd[2105]: Failed password for invalid user test from 203.0.113.45 port 52350 ssh2
+2026-12-12T02:14:10.540000+02:00 ubuntu-server sshd[2107]: Failed password for invalid user oracle from 203.0.113.45 port 52352 ssh2
+2026-12-12T02:14:13.100000+02:00 ubuntu-server sshd[2109]: Failed password for root from 203.0.113.45 port 52356 ssh2
+2026-12-12T02:14:15.480000+02:00 ubuntu-server sshd[2111]: Failed password for root from 203.0.113.45 port 52358 ssh2
+2026-12-12T02:14:18.050000+02:00 ubuntu-server sshd[2113]: Failed password for root from 203.0.113.45 port 52360 ssh2
+2026-12-12T02:14:20.760000+02:00 ubuntu-server sshd[2115]: Failed password for root from 203.0.113.45 port 52364 ssh2
+2026-12-12T02:14:23.330000+02:00 ubuntu-server sshd[2117]: Accepted password for root from 203.0.113.45 port 52366 ssh2
+2026-12-12T02:31:47.900000+02:00 ubuntu-server sshd[2290]: Failed password for invalid user guest from 192.0.2.88 port 40110 ssh2
+2026-12-12T02:31:52.150000+02:00 ubuntu-server sshd[2292]: Failed password for invalid user guest from 192.0.2.88 port 40114 ssh2
+2026-12-12T08:02:11.600000+02:00 ubuntu-server sshd[3010]: Accepted publickey for chakuoth from 198.51.100.7 port 41022 ssh2
+2026-12-12T09:15:30.410000+02:00 ubuntu-server sshd[3350]: Failed password for chakuoth from 198.51.100.7 port 41500 ssh2
+2026-12-12T09:15:36.870000+02:00 ubuntu-server sshd[3352]: Accepted password for chakuoth from 198.51.100.7 port 41502 ssh2
